@@ -9,3 +9,4 @@ Goals:
 * Adjustable and movable selections
 * Lockable aspect ratio of selection width to height
 * Ability to make a moveable selection stay on the parent element or move outside it
+* Ability to store size and position in relation to the global coordinate system where it is used
