@@ -1,4 +1,4 @@
-Welcome to the SwingSelection wiki!
+# Welcome to the SwingSelection wiki!
 
 SwingSelection is intended to be simple way to add a selection mechanism to a Swing GUI element.
 
